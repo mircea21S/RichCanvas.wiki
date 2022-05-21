@@ -59,7 +59,14 @@ Default values:
 ## Moving
 
 A dragging operation can be started by holding the left mouse button on an ```ItemContainer``` and moving the mouse. An ```ItemContainer``` can be dragged only if its ```IsDraggable``` dependency property is set to true.
+
+```RealTimeDraggingEnabled``` property tells if the ```Top``` and ```Left``` properties are updated while dragging or not. If is set to ```true``` the performance is impacted as it calls ```ArrangeOverride``` otherwise the ```PreviewLocationChanged``` event is raised when dragging the check the live location of the container.
+
 >Note: ItemContainers can be programmatically moved by setting their ```Top``` and ```Left``` dependency properties.
 
 If multiple items are selected, dragging one will move all selected items.
+
+Default values:
+- ```RealTimeDraggingEnabled```: false
+
 ***
