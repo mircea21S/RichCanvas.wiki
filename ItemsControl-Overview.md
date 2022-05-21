@@ -5,7 +5,7 @@
 * [Panning](#panning)
 * [Zooming](#zooming)
 * [Scrolling](#scrolling)
-* [Scrolling, Panning and Zooming limitation](#scrolling,-panning-and-zooming-limitation)
+* [Scrolling, Panning and Zooming limitation](#scrolling-panning-and-zooming-limitation)
 * [Selecting items](#selecting)
 * [Snapping to grid](#snapping)
 * [Customize](#customize)
