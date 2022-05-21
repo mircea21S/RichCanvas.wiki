@@ -5,6 +5,7 @@
 * [Panning](#panning)
 * [Zooming](#zooming)
 * [Scrolling](#scrolling)
+* [Scrolling, Panning and Zooming limitation](#Scrolling,-Panning-and-Zooming-limitation)
 * [Selecting items](#selecting)
 * [Snapping to grid](#snapping)
 * [Customize](#customize)
@@ -61,6 +62,15 @@ While scrolling or doing any other action that modifies the ```Viewport``` the `
 
 Default values:
 * ```ScrollFactor```: 10
+
+## Scrolling, Panning and Zooming limitation
+
+Scrolling, Panning and Zooming can be limited using the ```ExtentSize``` property which tells the maximum ```VerticalOffset``` and ```HorizontalOffset``` and the maximum ```ExtentHeight``` and ```ExtentWidth```. The other property, ```EnableNegativeScrolling``` stops the scroll or the pan or the zoom if a negative value for ```VerticalOffset``` has been reached.
+> Note: ```ExtentHeight``` could be maximum ```ExtentSize```.```Height``` * 2 when scroll is in both ways for example.
+
+Default values:
+* ```ExtentSize```: Size.Empty
+* ```EnableNegativeScrolling```: true
 
 ## Selecting
 
