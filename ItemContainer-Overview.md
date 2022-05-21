@@ -31,9 +31,9 @@ By default any RichItemContainer has a ```TransformGroup``` which contains ```Sc
   <Setter Property="richCanvas:RichItemContainer.ApplyTransform">
    <Setter.Value>
     <TransformGroup>
+     <RotateTransform Angle="30"></RotateTransform>
      <ScaleTransform></ScaleTransform>
      <TranslateTransform></TranslateTransform>
-     <RotateTransform Angle="30"></RotateTransform>
     </TransformGroup>
    </Setter.Value>
   </Setter>
