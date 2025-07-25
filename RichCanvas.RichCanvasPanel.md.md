@@ -3,7 +3,7 @@
 Namespace: [RichCanvas](RichCanvas.md)  
 Assembly: RichCanvas.dll  
 
-ItemsHost of <xref href="RichCanvas" data-throw-if-not-resolved="false"></xref>
+ItemsHost of [RichCanvas](RichCanvas.RichCanvas.md).
 
 ```csharp
 public class RichCanvasPanel : Panel, IAnimatable, ISupportInitialize, IFrameworkInputElement, IInputElement, IQueryAmbient, IAddChild
@@ -639,7 +639,7 @@ public class RichCanvasPanel : Panel, IAnimatable, ISupportInitialize, IFramewor
 
 ### <a id="RichCanvas_RichCanvasPanel_ExtentProperty"></a> ExtentProperty
 
-Identifies the <xref href="RichCanvas.RichCanvasPanel.Extent" data-throw-if-not-resolved="false"></xref> dependency property.
+Identifies the [Extent](RichCanvas.RichCanvasPanel.md/_edit#-extent) dependency property.
 
 ```csharp
 public static readonly DependencyProperty ExtentProperty
