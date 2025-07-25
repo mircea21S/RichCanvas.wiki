@@ -8,3 +8,4 @@
 
 ### [API](API)
 - [RichCanvas](RichCanvas)
+- [RichCanvasPanel](RichCanvasPanel)
