@@ -7,3 +7,4 @@
 ### [Performance](Performance)
 
 ### [API](API)
+- [RichCanvas](RichCanvas.RichCanvas.md)
