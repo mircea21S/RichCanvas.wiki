@@ -1,95 +1,42 @@
-### Table of contents
-## RichCanvas
-  href: RichCanvas.md
-  items:
-  - name: Classes
-  - name: RichCanvas
-    href: RichCanvas.RichCanvas.md
-  - name: RichCanvasCommands
-    href: RichCanvas.RichCanvasCommands.md
-  - name: RichCanvasContainer
-    href: RichCanvas.RichCanvasContainer.md
-  - name: RichCanvasPanel
-    href: RichCanvas.RichCanvasPanel.md
-  - name: Delegates
-  - name: PreviewLocationChanged
-    href: RichCanvas.PreviewLocationChanged.md
-- name: RichCanvas.Automation
-  href: RichCanvas.Automation.md
-  items:
-  - name: Classes
-  - name: RichItemContainerAutomationPeer
-    href: RichCanvas.Automation.RichItemContainerAutomationPeer.md
-  - name: RichItemsControlAutomationPeer
-    href: RichCanvas.Automation.RichItemsControlAutomationPeer.md
-- name: RichCanvas.Automation.ControlInformations
-  href: RichCanvas.Automation.ControlInformations.md
-  items:
-  - name: Classes
-  - name: RichItemContainerData
-    href: RichCanvas.Automation.ControlInformations.RichItemContainerData.md
-  - name: RichItemsControlData
-    href: RichCanvas.Automation.ControlInformations.RichItemsControlData.md
-- name: RichCanvas.Converters
-  href: RichCanvas.Converters.md
-  items:
-  - name: Classes
-  - name: UIntToRectConverter
-    href: RichCanvas.Converters.UIntToRectConverter.md
-- name: RichCanvas.CustomEventArgs
-  href: RichCanvas.CustomEventArgs.md
-  items:
-  - name: Classes
-  - name: DrawEndedEventArgs
-    href: RichCanvas.CustomEventArgs.DrawEndedEventArgs.md
-- name: RichCanvas.Gestures
-  href: RichCanvas.Gestures.md
-  items:
-  - name: Classes
-  - name: MouseKeyGesture
-    href: RichCanvas.Gestures.MouseKeyGesture.md
-  - name: MultiGesture
-    href: RichCanvas.Gestures.MultiGesture.md
-  - name: RichCanvasGestures
-    href: RichCanvas.Gestures.RichCanvasGestures.md
-- name: RichCanvas.Helpers
-  href: RichCanvas.Helpers.md
-  items:
-  - name: Classes
-  - name: VisualHelper
-    href: RichCanvas.Helpers.VisualHelper.md
-- name: RichCanvas.States
-  href: RichCanvas.States.md
-  items:
-  - name: Classes
-  - name: CanvasState
-    href: RichCanvas.States.CanvasState.md
-  - name: DefaultState
-    href: RichCanvas.States.DefaultState.md
-  - name: DrawingState
-    href: RichCanvas.States.DrawingState.md
-  - name: MultipleSelectionState
-    href: RichCanvas.States.MultipleSelectionState.md
-  - name: PanningState
-    href: RichCanvas.States.PanningState.md
-  - name: SingleSelectionState
-    href: RichCanvas.States.SingleSelectionState.md
-- name: RichCanvas.States.ContainerStates
-  href: RichCanvas.States.ContainerStates.md
-  items:
-  - name: Classes
-  - name: ContainerDefaultState
-    href: RichCanvas.States.ContainerStates.ContainerDefaultState.md
-  - name: ContainerState
-    href: RichCanvas.States.ContainerStates.ContainerState.md
-  - name: DraggingContainerState
-    href: RichCanvas.States.ContainerStates.DraggingContainerState.md
 
+## <a id="RichCanvas_Automation"></a> Namespace RichCanvas.Automation
 
+* ## <a id="RichCanvas_Automation_ControlInformations"></a> Namespace RichCanvas.Automation.ControlInformations
+  - [RichItemContainerData](RichCanvas.Automation.ControlInformations.RichItemContainerData.md)
+  - [RichItemsControlData](RichCanvas.Automation.ControlInformations.RichItemsControlData.md)
+- [RichItemContainerAutomationPeer](RichCanvas.Automation.RichItemContainerAutomationPeer.md)
+- [RichItemsControlAutomationPeer](RichCanvas.Automation.RichItemsControlAutomationPeer.md)
 
-- [RichItemsControl](RichItemsControl)
-- [RichItemContainer](RichItemContainer)
-- [RichCanvas](RichCanvas)
-- [Panning Grid](PanningGrid)
-- [Test](Test)
+## <a id="RichCanvas_Converters"></a> Namespace RichCanvas.Converters
+- [UIntToRectConverter](RichCanvas.Converters.UIntToRectConverter.md)
 
+## <a id="RichCanvas_CustomEventArgs"></a> Namespace RichCanvas.CustomEventArgs
+- [DrawEndedEventArgs](RichCanvas.CustomEventArgs.DrawEndedEventArgs.md)
+
+## <a id="RichCanvas_Gestures"></a> Namespace RichCanvas.Gestures
+- [MouseKeyGesture](RichCanvas.Gestures.MouseKeyGesture.md)
+- [MultiGesture](RichCanvas.Gestures.MultiGesture.md)
+- [RichCanvasGestures](RichCanvas.Gestures.RichCanvasGestures.md)
+
+## <a id="RichCanvas_Helpers"></a> Namespace RichCanvas.Helpers
+- [VisualHelper](RichCanvas.Helpers.VisualHelper.md)
+
+## <a id="RichCanvas_States"></a> Namespace RichCanvas.States
+
+* ## <a id="RichCanvas_States_ContainerStates"></a> Namespace RichCanvas.States.ContainerStates
+  - [ContainerDefaultState](RichCanvas.States.ContainerStates.ContainerDefaultState.md)
+  - [ContainerState](RichCanvas.States.ContainerStates.ContainerState.md)
+  - [DraggingContainerState](RichCanvas.States.ContainerStates.DraggingContainerState.md)
+- [CanvasState](RichCanvas.States.CanvasState.md)
+- [DefaultState](RichCanvas.States.DefaultState.md)
+- [DrawingState](RichCanvas.States.DrawingState.md)
+- [MultipleSelectionState](RichCanvas.States.MultipleSelectionState.md)
+- [PanningState](RichCanvas.States.PanningState.md)
+- [SingleSelectionState](RichCanvas.States.SingleSelectionState.md)
+
+## <a id="RichCanvas"></a> Namespace RichCanvas
+- [RichCanvas](RichCanvas.RichCanvas.md)
+- [RichCanvasCommands](RichCanvas.RichCanvasCommands.md)
+- [RichCanvasContainer](RichCanvas.RichCanvasContainer.md)
+- [RichCanvasPanel](RichCanvas.RichCanvasPanel.md)
+- [PreviewLocationChanged](RichCanvas.PreviewLocationChanged.md)
