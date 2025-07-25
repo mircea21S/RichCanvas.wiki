@@ -3,7 +3,7 @@
 Namespace: [RichCanvas](RichCanvas.md)  
 Assembly: RichCanvas.dll  
 
-<xref href="RichCanvas.RichCanvas" data-throw-if-not-resolved="false"></xref> items container.
+[RichCanvas](RichCanvas.RichCanvas.md) items container.
 
 ```csharp
 [TemplatePart(Name = "PART_ContentPresenter", Type = typeof(ContentPresenter))]
@@ -679,7 +679,7 @@ public class RichCanvasContainer : ContentControl, IAnimatable, ISupportInitiali
 
 ### <a id="RichCanvas_RichCanvasContainer__ctor"></a> RichCanvasContainer\(\)
 
-Initializes a new instance of <xref href="RichCanvas.RichCanvasContainer" data-throw-if-not-resolved="false"></xref> class.
+Initializes a new instance of [RichCanvasContainer](RichCanvas.RichCanvasContainer.md) class.
 
 ```csharp
 public RichCanvasContainer()
@@ -689,7 +689,7 @@ public RichCanvasContainer()
 
 ### <a id="RichCanvas_RichCanvasContainer_AllowScaleChangeToUpdatePositionProperty"></a> AllowScaleChangeToUpdatePositionProperty
 
-Identifies the <xref href="RichCanvas.RichCanvasContainer.AllowScaleChangeToUpdatePosition" data-throw-if-not-resolved="false"></xref> dependency property.
+Identifies the [AllowScaleChangeToUpdatePosition](RichCanvas.RichCanvasContainer.md#-AllowScaleChangeToUpdatePosition" dependency property.
 
 ```csharp
 public static DependencyProperty AllowScaleChangeToUpdatePositionProperty
@@ -701,7 +701,7 @@ public static DependencyProperty AllowScaleChangeToUpdatePositionProperty
 
 ### <a id="RichCanvas_RichCanvasContainer_ApplyTransformProperty"></a> ApplyTransformProperty
 
-Apply transforms on <xref href="RichCanvas.RichCanvasContainer" data-throw-if-not-resolved="false"></xref>
+Apply transforms on [RichCanvasContainer](RichCanvas.RichCanvasContainer.md).
 
 ```csharp
 public static DependencyProperty ApplyTransformProperty
@@ -737,7 +737,7 @@ public const double DefaultWidth = 1
 
 ### <a id="RichCanvas_RichCanvasContainer_DragCompletedEvent"></a> DragCompletedEvent
 
-Identifies the <xref href="RichCanvas.RichCanvasContainer.DragCompleted" data-throw-if-not-resolved="false"></xref> routed event.
+Identifies the [DragCompleted](RichCanvas.RichCanvasContainer.md#-DragCompleted" routed event.
 
 ```csharp
 public static readonly RoutedEvent DragCompletedEvent
