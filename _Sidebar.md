@@ -7,5 +7,5 @@
 ### [Performance](Performance)
 
 ### [API](API)
-- [RichCanvas](RichCanvas)
-- [RichCanvasPanel](RichCanvasPanel)
+- [RichCanvas](RichCanvas.RichCanvas.md)
+- [RichCanvasPanel](RichCanvas.RichCanvasPanel.md)
