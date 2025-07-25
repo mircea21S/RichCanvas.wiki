@@ -35,8 +35,8 @@
 - [SingleSelectionState](RichCanvas.States.SingleSelectionState.md)
 
 ## <a id="RichCanvas"></a> Namespace RichCanvas
-- [RichCanvas](RichCanvas.RichCanvas.md)
+- [RichCanvas](RichCanvas)
 - [RichCanvasCommands](RichCanvas.RichCanvasCommands.md)
 - [RichCanvasContainer](RichCanvas.RichCanvasContainer.md)
-- [RichCanvasPanel](RichCanvas.RichCanvasPanel.md)
+- [RichCanvasPanel](RichCanvasPanel)
 - [PreviewLocationChanged](RichCanvas.PreviewLocationChanged.md)
