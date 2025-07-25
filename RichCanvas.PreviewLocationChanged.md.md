@@ -3,7 +3,7 @@
 Namespace: [RichCanvas](RichCanvas.md)  
 Assembly: RichCanvas.dll  
 
-Delegate used to notify when an [RichCanvasContainer](RichCanvas.RichCanvasContainer.md) data-throw-if-not-resolved="false"></xref> is dragged.
+Delegate used to notify when an [RichCanvasContainer](RichCanvas.RichCanvasContainer.md) is dragged.
 
 ```csharp
 public delegate void PreviewLocationChanged(Point newLocation)
