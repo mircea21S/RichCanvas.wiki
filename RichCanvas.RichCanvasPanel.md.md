@@ -639,7 +639,7 @@ public class RichCanvasPanel : Panel, IAnimatable, ISupportInitialize, IFramewor
 
 ### <a id="RichCanvas_RichCanvasPanel_ExtentProperty"></a> ExtentProperty
 
-Identifies the [Extent](RichCanvas.RichCanvasPanel.md/_edit#-extent) dependency property.
+Identifies the [Extent](RichCanvas.RichCanvasPanel.md#-extent) dependency property.
 
 ```csharp
 public static readonly DependencyProperty ExtentProperty
