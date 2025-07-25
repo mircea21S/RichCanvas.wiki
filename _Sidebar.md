@@ -7,7 +7,3 @@
 ### [Performance](Performance)
 
 ### [API](API)
-- #### [RichItemsControl](RichItemsControl)
-- #### [RichItemContainer](RichItemContainer)
-- #### [RichCanvas](RichCanvas)
-- #### [PanningGrid](PanningGrid)
