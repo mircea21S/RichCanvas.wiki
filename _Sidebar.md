@@ -1,9 +1,13 @@
-### [Home](Home)
+<details>
+<summary><b>v.2.4.2 Wiki</b></summary>
 
-### [ItemsControl Overview](ItemsControl-Overview)
+#### [Home](Home)
 
-### [ItemContainer Overview](ItemContainer-Overview)
+#### [ItemsControl Overview](ItemsControl-Overview)
 
-### [Performance](Performance)
+#### [ItemContainer Overview](ItemContainer-Overview)
+
+#### [Performance](Performance)
+</details>
 
 ### [API](API)
