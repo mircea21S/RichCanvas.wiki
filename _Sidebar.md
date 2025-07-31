@@ -1,7 +1,7 @@
 <details>
 <summary><b>v.2.4.2 Wiki</b></summary>
 
-- ### [Home](Home)
+- ### [Home](Home-v2.4.2)
 
 - ### [ItemsControl Overview](ItemsControl-Overview)
 
