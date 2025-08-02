@@ -1,5 +1,3 @@
-# Overview
-
 ## Table of contents
 * [Drawing](#drawing)
 * [Panning](#panning)
