@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-### [RichCanvas Overview](RichCanvas)
+### [RichCanvas Overview](RichCanvas-Overview)
 
 ### [API](API)
 
