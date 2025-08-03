@@ -1,5 +1,8 @@
 # Overview
 
+> [!WARNING]
+> This is RichCanvas's old documentation based on version v2.4.2 or lower.
+
 ## Table of contents
 * [Drawing](#drawing)
 * [Panning](#panning)
