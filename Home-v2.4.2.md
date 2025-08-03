@@ -1,4 +1,7 @@
-# Welcome to the RichCanvas wiki!
+# Welcome to RichCanvas!
+
+> [!WARNING]
+> This is RichCanvas's old documentation based on version v2.4.2 or lower.
 
 ### Table of contents
 - [ItemsControl Overview](ItemsControl-Overview)
