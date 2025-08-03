@@ -1,3 +1,6 @@
+> [!WARNING]
+> This is RichCanvas's old documentation based on version v2.4.2 or lower.
+
 ## Table of contents
 * [Overview](#overview)
 * [Transform](#transform)
