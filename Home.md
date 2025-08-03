@@ -7,7 +7,7 @@
 >
 > Please update to v3.0.0 in order to keep up with new features, improvements or bug fixes coming with next versions. 
 
-RichCanvas is a WPF control that aims to deliver an enhanced and [performant]() Canvas control with [built-in features](RichCanvas-Overview) like panning, zooming, scrolling, drawing while also being able to hold [items]() which can be selected and dragged.
+RichCanvas is a WPF control that aims to deliver an enhanced and [performant]() Canvas control with [built-in features](RichCanvas-Overview) like panning, zooming, scrolling, drawing while also being able to hold [items](RichCanvasContainer-Overview) which can be selected and dragged.
 
 RichCanvas is designed to work with MVVM.
 
