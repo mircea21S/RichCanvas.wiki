@@ -10,6 +10,10 @@
 * [Customize](RichCanvas-Overview#customize)
 
 ### [RichCanvasContainer Overview](RichCanvasContainer-Overview)
+* [Positioning](RichCanvasContainer-Overview#positioning)
+* [Transforms](RichCanvasContainer-Overview#transforms)
+* [Selecting](RichCanvasContainer-Overview#selecting)
+* [Dragging](RichCanvasContainer-Overview#dragging)
 
 ### [API](API)
 
