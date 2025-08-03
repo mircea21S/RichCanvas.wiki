@@ -1,7 +1,7 @@
 # Welcome to the RichCanvas!
 
 > [!IMPORTANT]
-> You are reading the docs for [RichCanvas v3.0.0 or greater](). Versions before v3.0.0 will not be actively maintained anymore. [Old documentation](Home-v2.4.2) will still be available for a while as well as the [code]() for anyone still interested.
+> You are reading the docs for [RichCanvas v3.0.0 or greater](). Versions before v3.0.0 will not be actively maintained anymore. [Old documentation](Home-v2.4.2) will still be available for a while as well as the [code](https://github.com/mircea21S/RichCanvas/tree/v2.4.2) for anyone still interested.
 > 
 > For migrating to v3.0.0 please refer to the [changelog]() or read the current updated docs.
 >
