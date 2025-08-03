@@ -18,7 +18,7 @@
 ### [API](API)
 
 <details>
-<summary><h4>v.2.4.2 Wiki</h4></summary>
+<summary><h3>v.2.4.2 Wiki</h3></summary>
 
 - ### [Home](Home-v2.4.2)
 
