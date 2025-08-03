@@ -2,6 +2,8 @@
 
 ### [RichCanvas Overview](RichCanvas-Overview)
 
+### [RichCanvasContainer Overview](RichCanvasContainer-Overview)
+
 ### [API](API)
 
 <details>
