@@ -1,6 +1,13 @@
 ### [Home](Home)
 
 ### [RichCanvas Overview](RichCanvas-Overview)
+* [Drawing](RichCanvas-Overview#drawing)
+* [Panning](RichCanvas-Overview#panning)
+* [Zooming](RichCanvas-Overview#zooming)
+* [Scrolling](RichCanvas-Overview#scrolling)
+* [Selecting items](RichCanvas-Overview#selecting)
+* [Snapping to grid](RichCanvas-Overview#snapping)
+* [Customize](RichCanvas-Overview#customize)
 
 ### [RichCanvasContainer Overview](RichCanvasContainer-Overview)
 
