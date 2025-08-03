@@ -15,6 +15,8 @@
 * [Selecting](RichCanvasContainer-Overview#selecting)
 * [Dragging](RichCanvasContainer-Overview#dragging)
 
+### [Performance](RichCanvas-Performance-Overview)
+
 ### [API](API)
 
 <details>
