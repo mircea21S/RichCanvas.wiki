@@ -2,7 +2,7 @@
 
 ## Table of contents
 * [Positioning](#positioning)
-* [Transforms](#transforms)
+* [Transforms](#Transform)
 * [Selecting](#selecting)
 * [Dragging](#dragging)
 
