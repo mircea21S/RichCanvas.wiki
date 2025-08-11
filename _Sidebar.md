@@ -11,7 +11,7 @@
 
 ### [RichCanvasContainer Overview](RichCanvasContainer-Overview)
 * [Positioning](RichCanvasContainer-Overview#positioning)
-* [Transforms](RichCanvasContainer-Overview#transforms)
+* [Transforms](RichCanvasContainer-Overview#Transform)
 * [Selecting](RichCanvasContainer-Overview#selecting)
 * [Dragging](RichCanvasContainer-Overview#dragging)
 
