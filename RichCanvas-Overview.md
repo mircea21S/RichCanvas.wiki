@@ -136,6 +136,11 @@ Default values:
 
 ## Customize
 
+> [!IMPORTANT]
+> Docs about new states design that RichCanvas is relying on, starting with v3.0.0, will be added.
+>
+> Read v3.0.0 changelog to see added methods and start from there until docs will be updated.
+
 You can customize different parts of the library by setting those dependency properties:
 
 ```SelectionRectangleStyle``` - change the style of selection rectangle used when Selecting
